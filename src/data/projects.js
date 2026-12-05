@@ -144,6 +144,35 @@ const projects = [
     recommendation: "Explore the live platform to see the inventory workflow.",
     liveUrl: "https://stockflow-murex-tau.vercel.app", sourceUrl: "https://github.com/ahmedhassan232/stockflow",
   },
+
+  {
+    id: 11,
+    image: "/images/projects/sales-performance.svg",
+    name: "PropertyPro",
+    category: "web",
+    badge: "SaaS · Real Estate",
+    problem: "A web-based platform for organizing property information and real-estate operations.",
+    dataset: "Property and real-estate operational records",
+    tools: ["Next.js", "TypeScript", "PostgreSQL", "Vercel"],
+    insights: ["Centralized property-management workflows", "Structured property records", "Web-based access to operational information"],
+    recommendation: "Explore the live PropertyPro platform.",
+    liveUrl: "https://propertypro-1jqw.vercel.app/",
+    sourceUrl: "https://github.com/ahmedhassan232/propertypro",
+  },
+  {
+    id: 12,
+    image: "/images/projects/sales-performance.svg",
+    name: "ClinicPro",
+    category: "web",
+    badge: "SaaS · Healthcare",
+    problem: "A clinic-management platform bringing patient care and clinic administration workflows into one system.",
+    dataset: "Clinic, patient, appointment, and operational records",
+    tools: ["Next.js", "TypeScript", "Drizzle ORM", "PostgreSQL", "Neon", "Vercel"],
+    insights: ["Multi-clinic SaaS management", "Patient and appointment workflows", "Clinical, financial, and administrative modules"],
+    recommendation: "Explore the live ClinicPro platform.",
+    liveUrl: "https://clinicpro-arabic.vercel.app/",
+    sourceUrl: "https://github.com/ahmedhassan232/clinicpro-arabic",
+  },
 ];
 
 export default projects;
